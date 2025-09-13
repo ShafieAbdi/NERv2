@@ -1,0 +1,3242 @@
+[
+  {
+    "text": "In kastoo ay suuragal tahay in aysan ku faraxsanayn, haddana waa in bisadaha guriga lagu celiyo. Balse, Ururka ay ku mideysan yihiin dhaqaatiirta Xoolaha ee Britain waxay carabka ku adkeeyeen in \"dadka xanaaneysta yaanyuuraha aysan ka walwalin\" in ay fayraska ka qaadaan. \"Ma jiro hal kiis xitaa oo ah eey ama yaanyuur fayraska Covid-19 u gudbisay qof bini-aadam ah,\" Sida uu sheegay Dr Angel Almendros oo ka tirsan jaamacadda City University ee Hong Kong, oo BBC News la hadlay. Cilmi-baarayaasha waxay sheegayaan in bisadaha ay isu gudbin karaan fayraskan. Dr Alemndros wuxuu intaa ku daray in ay muhiim tahay in qof kasta uu bisaddiisa ku celiyo guriga - halkaas oo badqab u leh - xilligan uu jiro xanuunkan safmarka ah ee coronavirus. Gudoomiyaha Ururka ay ku mideysan yihiin dhaqaatiirta xoolaha ee Britain BVA, Daniella Dos Santos, waxay BBC News u sheegtay in ay taladaas ku raacsan tahay dhaqaatiirta kale. Markaa ka dib waxay cadeeyeen in wanaagga uu yahay in dadka leh eeyaha iyo bisadaha in ay walaacaan ay horseedeyso in ay feejignaan muujiyaan, ayna guriga ku celiyaan oo aan loo ogolaan in ay banaanka u baxaan. \"Keliya marka qof ka mid ah dadka gurigaas ku nool lagu arko astaamaha fayraska Covid-19\", waa marka ay tahay in guriga lagu celiyo, ayey tiri. Qof kasta oo bisad ama eey xanaaneysta waa in uu \"nadaafadda ilaaliyo gacmahana iska dhaqo,\" ayey hadalka ku sii dartay. \"Dufta xaywaankan waxaa ku dhuuman kara fayraska in muddo ah, haddii ay la kulmaan qof la xanuunsan coronavirus.\" Sida ka muuqatay warqad dhowaan la qoray oo Dr Angel Almendros uu ku suntanaa oo la xiriirtay kiiska eey 17 sano jir ah oo ku nool Hong Kong, waxaa lagu cadeeyay in fayraska Covid-19 uu ka qaaday qofkii xanaaneysanayay. \"Balse, xitaa haddii ay jiraan jiisaskan la xaqiijiyay, haddana xaywaankan lama xanuunsanayaan fayraska,\" ayuu yiri. \"Sida laga bartay xanuunkii Sars-Cov ee Hong Kong, sannadkii 2003-dii, xilligaas oo dhowr eey iyo bisad ay qaadeen fayraska, haddana weligood laguma arkin xanuun. Ma jirto caddeyn muujineysa in eeyaha iyo yaanyuuraha ay xanuunsanayaan ama ay fayraska u gudbinayaan dadka\". Sideey aadanaha fayraskan ugu gudbiyaan xaywaankan? Waxay u muuqataa in bisadaha ay u nugul yihiin in fayraskan uu ku noqdo caabuq kaga dhaca neef-mareenka - Fayraska wuxuu raacayaa hawada marka aadanaha ay qufacaan, hindhisoodaan, ama ay neefsadaan. Ka dib markii bisad ku sugan Belgium laga helay fayraska, isbuuc ka hor, qofkii xanaaneysanayayna waxaa lagu arkay astaamaha xanuunkan. Seynisyahanno ku sugan Shiinaha oo tijaabooyiin sameeyay waxay soo bandhigeen caddeynmo muujinaya fayraska sida ay isugu gudbiyaan bisadaha. \"Waa arrin la yaab leh in la ogaado in bisadaha uu ku dhici karo fayraskan, iyadoo Shabeel uu ku dhacay,\" ayuu yiri Prof Bryan Charleston, Agaasimaha Machadka UK's Pirbright Institute, kaas oo ka shaqeeya baaritaanka cudurada faafa. Sidoo kale, \"caddeynta isu gudbinta\" ee Bini-aadamka uu fayraska u gudbiyo xaywaanka waa mid isa soo tareysa. Hal shabeel oo ku jira xerada Bronx Zoo ee Malayanayaa laga helay Covid-19. Waxaa kaloo jirta caddeyn ah in aadanaha uu xaywaanka u gudbin karo cudurada ku dhaca neef mareenka, taas oo walaac ku abuurtay dhaqaatiirta xoolaha oo ah in Covid-19 uu ku faafo dunida uuna helis geliyo noolaha kale sida Goriilaha. Dhammaan kiisaskaas tirada badan ee saameeyay aadanaha waxay halis ku yihiin xaywaanaadka kale. \"Waan ognahay in fayraska uu xoolaha ka soo boodo kuna dego bini-aadamka, bilowgii musiibadan, balse taasi waxay u muuqataa in dadka ay cunayeen xoolaha qabay xanuunka,\" ayuu yiri Prof Charleston. Ma jirto caddeyn ah in xoolaha ay fayraskan markale u gudbin karaan aadanaha. \"Xoolaha iyo xaywaanaadka kale u dawee sida loo daweynayo qofkii xanaaneysanayay. Haddaba, haddii aad xanuunsan tahay, ha u dhowaan bisadaha iyo eeyaha,\" ayuu yiri Dr Almendros. \"Waxaan rajeynayaa dadka bisadaha ama eeyaha guriga ku haysta in ay taladan wanaagsan si fiican ugu seexdaan,\" ayuu hadalka ku daray. \"Ma fuda maalmahan, waan ogahay\".",
+    "label": [
+      {
+        "end": 111,
+        "text": "Ururka ",
+        "start": 104,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 146,
+        "text": "dhaqaatiirta ",
+        "start": 133,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 154,
+        "text": "Xoolaha ",
+        "start": 146,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 165,
+        "text": "Britain ",
+        "start": 157,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 392,
+        "text": "Angel",
+        "start": 387,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 402,
+        "text": "Almendros",
+        "start": 393,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 450,
+        "text": "Hong",
+        "start": 446,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 455,
+        "text": "Kong",
+        "start": 451,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 464,
+        "text": "BBC ",
+        "start": 460,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 469,
+        "text": "News ",
+        "start": 464,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 571,
+        "text": "Alemndros",
+        "start": 562,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 792,
+        "text": "dhaqaatiirta",
+        "start": 780,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 801,
+        "text": "xoolaha ",
+        "start": 793,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 812,
+        "text": "Britain ",
+        "start": 804,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 815,
+        "text": "BVA",
+        "start": 812,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 826,
+        "text": "Daniella ",
+        "start": 817,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 830,
+        "text": "Dos ",
+        "start": 826,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 836,
+        "text": "Santos",
+        "start": 830,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 848,
+        "text": "BBC ",
+        "start": 844,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 853,
+        "text": "News ",
+        "start": 848,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1558,
+        "text": "Angel ",
+        "start": 1552,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1568,
+        "text": "Almendros ",
+        "start": 1558,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1641,
+        "text": "Hong ",
+        "start": 1636,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1645,
+        "text": "Kong",
+        "start": 1641,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 1887,
+        "text": "Hong ",
+        "start": 1882,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1891,
+        "text": "Kong",
+        "start": 1887,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 2534,
+        "text": "Shiinaha ",
+        "start": 2525,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 2770,
+        "text": "Bryan ",
+        "start": 2764,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 2780,
+        "text": "Charleston",
+        "start": 2770,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 2826,
+        "text": "UK's Pirbright Institute",
+        "start": 2802,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 3021,
+        "text": "Bronx",
+        "start": 3016,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 3026,
+        "text": "Zoo ",
+        "start": 3022,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 3586,
+        "text": "Charleston",
+        "start": 3576,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 3842,
+        "text": "Almendros",
+        "start": 3833,
+        "labels": [
+          "PER"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T14:49:08.144088Z",
+    "updated_at": "2024-02-27T14:49:08.144095Z",
+    "lead_time": 597.451
+  },
+  {
+    "text": "Shiinaha ayaa balaayiin doolar galiyay hagaajinta khadadka tareenka Tareenkaasi ayaa ka dhaqaaqay magaalada Yiwu oo ku taalla bariga dalka Shiinaha isaga oo wada dhar, boorsooyin iyo alaabada kale ee guryaha wuxuuna magaalada London tagi doonaa mudo labo todobaad gudahood ah. Alaabta ayaa la saari doonaa tareenno kale oo jooga goobaha ay ku kala wareegaaan tareennadu. Shiinaha ayaa sanadihii u dambeeyay sare u qaaday ballaarinta khadadka tareenada ee sida tooska ah u taga magaalooyin Yurub ku yaalla, arrintaas oo qayb ka ah mashruuc ay ugu yeeraan New Silk Route. Adeegani wuxuu ganacsatada alaabada dhoofisa siin doona hannaan u dhexeeya midka ay alaabadooda maraakiibta saaraan oo raqiis ah balse wakhti dheer qaata iyo midka dhakhsaha badan ee diyaaradaha xamuulka la adeegsado oo qaali ah.",
+    "label": [
+      {
+        "end": 9,
+        "text": "Shiinaha ",
+        "start": 0,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 113,
+        "text": "Yiwu ",
+        "start": 108,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 133,
+        "text": "bariga ",
+        "start": 126,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 139,
+        "text": "dalka ",
+        "start": 133,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 148,
+        "text": "Shiinaha ",
+        "start": 139,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 233,
+        "text": "London ",
+        "start": 226,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 380,
+        "text": "Shiinaha ",
+        "start": 371,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 495,
+        "text": "Yurub ",
+        "start": 489,
+        "labels": [
+          "B-LOC"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T14:51:14.983129Z",
+    "updated_at": "2024-02-27T14:51:14.983136Z",
+    "lead_time": 124.111
+  },
+  {
+    "text": "Hillary Clinton Warqadda agaasimaha FBI-du u diray xubnaha Congress-ku may ahayn mid faahfaasan. Waxa keliya ee uu ku sheegay ayaa ahaa in emaillo cusb la helay kuwaas oo xidhiidh la yeelan kara baadhitaanka. Waxa la sheegayaa in emailladan si lama filaan ah ay uga soo baxeen baadhitaan kale oo lagu wadey Anthony Weiner oo ah ninka ay u dhaxday Huma Abedin oo ah haweenay kaaliye u ahayd Hillary Clinton. Agab leeyihiin Ms Abedin iyo ninkeeda Weiner oo aha xubin eedo dul hoganayaan oo hore uga tirsanaan jiray Congress-ka lagana soo dooran jiray New Yok, ayaa ay FBI-du la wareegtay si ay u baadhaan bal inuu uga diray emaillo shukaansi ah gabadh yar oo shan iyo toban jir ah oo ku nool gobolka North Carolina. Iyadoo hadaba ay xaaladdu sidaa tahay oo qoraalladan la helay aanay si toosa uga soo bixin emaillada Mrs Clinton, ayaa Donald Trump wuxu hadan ammaanay baadhitaankan cusub ee ay FBI-du wadaan waxaanu u sheegay taageerayaal xamaasadaysan oo uu la hadlayey in hab dhaqanka haweenayda ay loollamayaan halis geliyey nabadgelyada Maraykanka. Hadaba waxa muuqata in iyadoo kow iyo toban maalmood oo keli ahi ka hadheen maalintii doorashada, in uu isku dayey inu ka faa'iidayso fadeexaddan ugu dambaysey ee soo baxday si uu bal u yareeyo farqiga u dhaxeeya isaga iyo Clinton ee ah tirada taageerayaasha.",
+    "label": [
+      {
+        "end": 8,
+        "text": "Hillary ",
+        "start": 0,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 16,
+        "text": "Clinton ",
+        "start": 8,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 39,
+        "text": "FBI",
+        "start": 36,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 67,
+        "text": "Congress",
+        "start": 59,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 315,
+        "text": "Anthony ",
+        "start": 307,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 322,
+        "text": "Weiner ",
+        "start": 315,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 352,
+        "text": "Huma ",
+        "start": 347,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 359,
+        "text": "Abedin ",
+        "start": 352,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 398,
+        "text": "Hillary ",
+        "start": 390,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 405,
+        "text": "Clinton",
+        "start": 398,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 432,
+        "text": "Abedin ",
+        "start": 425,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 452,
+        "text": "Weiner ",
+        "start": 445,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 521,
+        "text": "Congress",
+        "start": 513,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 553,
+        "text": "New ",
+        "start": 549,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 556,
+        "text": "Yok",
+        "start": 553,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 569,
+        "text": "FBI",
+        "start": 566,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 704,
+        "text": "North ",
+        "start": 698,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 712,
+        "text": "Carolina",
+        "start": 704,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 826,
+        "text": "Clinton",
+        "start": 819,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 840,
+        "text": "Donald ",
+        "start": 833,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 846,
+        "text": "Trump ",
+        "start": 840,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 895,
+        "text": "FBI",
+        "start": 892,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1049,
+        "text": "Maraykanka",
+        "start": 1039,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1282,
+        "text": "Clinton ",
+        "start": 1274,
+        "labels": [
+          "PER"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:02:07.733647Z",
+    "updated_at": "2024-02-27T15:02:07.733652Z",
+    "lead_time": 133.594
+  },
+  {
+    "text": "Shan qof ayaa ku dhimatay toogashada Maryland Weriye meesha joogay ayaa sheegay in qof hubaysan uu dadka ka toogtay muraayada dhismaha. Shir jaraa'id oo maamulku ay qabteen ayaa lagu sheegay in ay dhacday toogasho galabnimadii Talaadada. 'Dad badan ayaa shilkani ku dhintay' Waxaa sidaasi yiri sarkaal maamulka u hadlay. Boolisku waxay sheegeen inaysan sheegi karin nooca hubka la isticmaalay.Waxayna intaasi raaciyeen in qofka laga shakisan yahay ay boolisku baaritaan ku hayaan. Waxaana baaritaanada socda ka qaybqaadanaya hay'adaha amaanka oo FPI ay ka mid tahay. Sarkaal lagu magacaabo Ryan Frashure ayaa sheegay inaanan la xaqiijin karin in toogashadu ay ka dhacday qolka wararka. Waxuuna intaasi raaciyay in boolisku ay weli dadka ka saarayaan dhismaha. Wargeyskan la weeraray ayaa ah jariirad maalinle ah kana tirsan warbaahinta Capital Gazzete.",
+    "label": [
+      {
+        "end": 46,
+        "text": "Maryland ",
+        "start": 37,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 550,
+        "text": "FPI ",
+        "start": 546,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 595,
+        "text": "Ryan ",
+        "start": 590,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 604,
+        "text": "Frashure ",
+        "start": 595,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 844,
+        "text": "Capital ",
+        "start": 836,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 851,
+        "text": "Gazzete",
+        "start": 844,
+        "labels": [
+          "I-ORG"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:19:52.836489Z",
+    "updated_at": "2024-02-27T15:19:52.836497Z",
+    "lead_time": 208.379
+  },
+  {
+    "text": "Habaas ku habsaday magaalada ayaa sii murjiyey xaaladda Dadku waxay ka sheeganayeen dhibaatooyin xagga neefsashada ah, ayadoo tiro bandanna ay magaalada ku sifeeyeen mid aan lagu noolaan karin. Waxaa lagula taliyey dadka in ay guryaha ku jiraan.. \"Xaaladdan oo kale, habaaska ayaa noqday mid wasakh sida, heerka wasakhdana 8 ilaa 9 goor ayuu ka sarreeya heerka caadiga ah. Markii aan neefsanno, waxaan qaadanaynaa waxyaabo sun ah, oo saamayn caafimaad yeelan kara\" sidaa waxaa tiri Anumita Roy Chowdhury, agaasimaha fulinta ee xarunta sayniska iyo bii'ada. Delhi waxay horeba u ahayd mid ka mid ah magaalooyinka ugu wasakhda badan dunida Delhi horeba waxay u ahayd mid ka mid ah magaalooyinka hawadoodu ugu wasakhda badan tahay dunida, laakin isbeddelka cimilada ayaa uga sii daray dhibaatadii ay ku qabeen dadka ku nool. In badan oo dadkaas ka mid ah ayaa baraha bulshada soo dhigay walaacooda, ayagoo xukuumadda ka codsaday inay talaabo qaaddo. Marka la gaaro bilaha Nofembar iyo Disembar sannad kasta waxaa aad u xumaada tayada hawada, beeralayduna waxay miraha sii goostaan ka hor xilligaas. Heerka dikhowga hawada ayaa gaaray ilaa 30 goor inta ay hay'adda caafimaadka adduunka u astaysay in ay tahay heerka bedqabka ee magaalada Delhi sannadkii hore.",
+    "label": [
+      {
+        "end": 490,
+        "text": "Anumita ",
+        "start": 482,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 494,
+        "text": "Roy ",
+        "start": 490,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 503,
+        "text": "Chowdhury",
+        "start": 494,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 563,
+        "text": "Delhi ",
+        "start": 557,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 644,
+        "text": "Delhi ",
+        "start": 638,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1239,
+        "text": "Delhi",
+        "start": 1234,
+        "labels": [
+          "B-LOC"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:21:34.492250Z",
+    "updated_at": "2024-02-27T15:21:34.492258Z",
+    "lead_time": 93.219
+  },
+  {
+    "text": "Guddoomiye Maxamed Mursal Sheekh Cabdiraxmaan ayaa kadib markii qaar ka mid ah xildhibaanada ka hadleen mooshinka la horkeenay ayuu cod geliyay waxana uu sheegay in muddo 7-bil ah oo ka bilaabaneysay 1-da November 2020 Ku siman 8-da Febaraayo 2021 xubnaha heshiiska 17-kii September 2020 galay ay dayaceen fursad lagu hirgelin karay Doorashooyinka sida uu hadalka u dhigay. Madaxweynaha dowladda Federaalka Soomaaliya Maxamed Cabdullaahi Farmaajo ayaa soo dhaweeyey Sharciga Gaarka ah ee Golaha Shacabka Federaalka Soomaaliya ay ka soo saareen jiheynta doorashooyinka heer Federaal, kaddib markii sida uu sheegay qaar ka mid ah Dowlad Goboleedyadu ay curyaamiyeen Heshiiskii 17-ka Sebteembar ee Doorashooyinka dalka oo 26-kii Sebteembar 2020 uu ansixiyey Baarlamaanka Soomaaliya. Go'aankan ayaa waxaa jira xildhibaano taageersan iyo kuwa ka soo horjeeda oo sharci darro u arka oo ku doodaya in xilidhibaanada uu waqtooga dhammaaday. Xildhibaanada ka soo horjeeda waxaa ka mid ah xildhibaan Odowaa oo sheegay in xildhibaanada \"waqtigooda dhammaaday ay qaadeen tallaabo muddo xilieedka loogu kordhinayo hay'adaha dowladda, taasi oo uu ku timaamay inay tahay ayaan darro weyn iyadoo Soomaaliya ay xaalad adag ku jirta. Xildhibaan Odowaa \"Soomaaliya waxaa lagu heshiiyay in afar sano kasta ay doorasho ka dhacdo dalka marka tan waxay muujinaysaa inay tahay tallaabo uu qaaday madaxweynaha mudoo xileedkiisa dhamaaday oo ku fashilmay in doorasho heshiis lagu yahay dalka ka qabto.\" \"Waxaa ayaan darro ah inuu Farmaajo ka saxdo baarlamaanka mudoo kororsi laba sannadood ah ay guddoonka baarlamaankana ka qabalaan marka waa kherul caadi ah oo khilaafsan dastuurka iyo daruufaha uu dalka ku jiro.\" \"Afar sano oo la soo dhaafay waxay qaban waayeen madaxweyne farmaajo iyo xukuumadda uma maleeynayo in laba sano ay ku qabanayaan marka ima muuqato sabab muddo kordhin loo sameeyo marka waxaad iska mooddaa inay tahay anigaa iska iri.\" \"Aniga iyo xildhibaanada saaxibaday ah waan iska diidnay inaan u codeeyno, halka xildhibaano kale oo badanna albaabada si sharci darro ah looga xirtay oo ciidan ayaa la hordhigay.\" \"Anaga markasta waxaan u taaganahay inaan dadka ka wacyi gelino waxaan inay khalad yihiin u sheegno marwalbana arrintan waxay ku dhammaaneysaa in la wada arrinsado ee muddo kororsiga beenta ah ma soconayo.\" Dastuurka Soomaaliya iyo dumarka Dhinaca kale xildhibaanada taageeray go'aanka golaha shacabka waxaa kamid ah xildhibaan Ibraahim Issaq Yarow oo sheegay in go'aanka baarlamaanka ee maanta uu ku saleysnaa qodobka 47-aad ee dastuurka. Xildhibaan Isaaq Yarow \"Arrimaha doorashooyinka way cakirmeen ka dib markii sidii baarlamaanka u ansixiyay loo meelmarin waayay oo madaxdii loo xilsaaray ay ku meelmarin waayeen heshiiskii 17-kii Sebteemar xilliigii loogu talagalay oo muddo dheer ay ku qaadatay ayna muuqato in haatan aan rajo laga qabin inay xal ka gaari karaan marka baarlamaanka waxa uu wakiil ka yahay cakirnaanta taagan haatan in laga baxo, awoodana shacabka loo celiyo oo dastuurka la waafajiyo.\" \"Waxa uu ahaa sharci gaar ah oo la waafajiyay jahaynta doorashada heer federaal waxaana uu guddiga madaxa banaan ee doorashooyinka u ogolaanayaa in maandeedkoodii ahaa in doorashada ay iyaga maamulaan farogelin la'aan.\" \"Baarlamaanka waa uu dulqaatay oo waxa uu sugayay arrimaha doorashada sebteembar ilaa maanta oo ah muddo ku siman 7 bilood marka baarlamaaka ma sugu karo waxaan meel u socon marka baarlamaanka maata waxa uu qaaday tallaabo looga baahnaa mugdigina meesha waa laga saaray.\"",
+    "label": [
+      {
+        "end": 19,
+        "text": "Maxamed ",
+        "start": 11,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 26,
+        "text": "Mursal ",
+        "start": 19,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 33,
+        "text": "Sheekh ",
+        "start": 26,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 46,
+        "text": "Cabdiraxmaan ",
+        "start": 33,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 426,
+        "text": "Maxamed ",
+        "start": 418,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 438,
+        "text": "Cabdullaahi ",
+        "start": 426,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 447,
+        "text": "Farmaajo ",
+        "start": 438,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 495,
+        "text": "Golaha ",
+        "start": 488,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 504,
+        "text": "Shacabka ",
+        "start": 495,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 515,
+        "text": "Federaalka ",
+        "start": 504,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 526,
+        "text": "Soomaaliya ",
+        "start": 515,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 768,
+        "text": "Baarlamaanka ",
+        "start": 755,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 778,
+        "text": "Soomaaliya",
+        "start": 768,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 997,
+        "text": "Odowaa ",
+        "start": 990,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1191,
+        "text": "Soomaaliya ",
+        "start": 1180,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1234,
+        "text": "Odowaa ",
+        "start": 1227,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1246,
+        "text": "Soomaaliya ",
+        "start": 1235,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1513,
+        "text": "Farmaajo ",
+        "start": 1504,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1759,
+        "text": "farmaajo ",
+        "start": 1750,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 2333,
+        "text": "Soomaaliya ",
+        "start": 2322,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 2442,
+        "text": "Ibraahim ",
+        "start": 2433,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 2448,
+        "text": "Issaq ",
+        "start": 2442,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 2454,
+        "text": "Yarow ",
+        "start": 2448,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 2562,
+        "text": "Isaaq ",
+        "start": 2556,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 2568,
+        "text": "Yarow ",
+        "start": 2562,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 2894,
+        "text": "baarlamaanka ",
+        "start": 2881,
+        "labels": [
+          "B-ORG"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:30:09.155999Z",
+    "updated_at": "2024-02-27T15:30:09.156007Z",
+    "lead_time": 235.544
+  },
+  {
+    "text": "Waa dagaalkii ugu xumaa ee ka dhaca Nagorno-Karabakh tan iyo xabad joojintii 1994 Wasiirka arrimaha dibedda Sergei Lavrov ayaa u soo bandhigay dalabkan baaq ee uu u dirayey labadan dowladood, sida ay baahiyeen - isaga oo dhanka kalena intaa ku daray in uu ku booriyay in la joojiyo \"wax kasta oo xaaladda sii xumayn kara\" In ka badan 100 dhimasho ayaa la soo sheegay tan iyo Axadii, taas oo ka dhigaysa dagaalkii ugu cuslaa ee sanado ka dhaca Nagorno-Karabakh. Goobtan ayaa si rasmi ah qeyb uga ah Azerbaijan, waxaana xukuma dad ka soo jeeda Armenia Armenia iyo Azerbaijan - waa laba dal oo horey u ahaa jamhuuriyadihii Midowgii Soofiyeeti - waxayna dagaallo ku dhex mareen sannadihii 1988-1994 gobolkaas. Waxaana sii kordheysay cabsida laga qabay in quwadaha caalamka ay u horseedaan khilaaf daba dheeraada. Arbacadii, xafiiska Mr Lavrov wuxuu sheegay inuu u yeeray wasiirrada arrimaha dibedda ee labada waddan ee Armenia iyo Azerbaijan si loogu sheego in Ruushka uu diyaar u yahay inuu martigaliyo wadahadallo nabdeed oo oo lagu xaajooyinka isku maandhaafsan yihiin. Madaxweynaha Ruushka Vladimir Putin wuxuu dagaalkan hab taleefana kala hadlay madaxweynaha Faransiiska Emmanuel Macron Labada hoggaamiyeba waxay ku celiyeen baaqyada quwadaha adduunka ee ah in la sameeyo xabad joojin degdegga ah. Ruushka ayaa se qeyb ka ah isbaheysi militari oo ay la leeyihiin Armenia, waxaana uu dalkaasi ku leeyahay saldhig milatari. Si kastaba ha noqotee, waxay sidoo kale xiriir dhow la leeyihiin dowladda Azerbaijan. Armenia waxay taageertaa Nagorno-Karabakh, laakiin waligeed si rasmi ah uma ay aqoonsan. Ma cadda waxa dib u soo laba kaclaysiiyey dagaalkan, asee arbacadii shalay ahayd madaxweynihii Azerbaijan Ilham Aliyey, waxa uu ballan ku qaaday inay dagaallami doonan tan iyo inta ciidammada Armenia ka baxayaaan aaggaga ay isku hayaan. Waxaana uu sheegay in shuruudda keliya ee ku xidhan xabbad joojinna ay taas tahay. Nagorno-Karabakh - Xaqiiqooyin ku saabsan",
+    "label": [
+      {
+        "end": 43,
+        "text": "Nagorno",
+        "start": 36,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 53,
+        "text": "Karabakh ",
+        "start": 44,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 114,
+        "text": "Sergei",
+        "start": 108,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 122,
+        "text": "Lavrov ",
+        "start": 115,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 450,
+        "text": "Nagorno",
+        "start": 443,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 459,
+        "text": "Karabakh",
+        "start": 451,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 508,
+        "text": "Azerbaijan",
+        "start": 498,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 550,
+        "text": "Armenia ",
+        "start": 542,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 558,
+        "text": "Armenia ",
+        "start": 550,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 573,
+        "text": "Azerbaijan ",
+        "start": 562,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 620,
+        "text": "jamhuuriyadihii ",
+        "start": 604,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 629,
+        "text": "Midowgii ",
+        "start": 620,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 640,
+        "text": "Soofiyeeti ",
+        "start": 629,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 839,
+        "text": "Lavrov ",
+        "start": 832,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 923,
+        "text": "Armenia ",
+        "start": 915,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 938,
+        "text": "Azerbaijan ",
+        "start": 927,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 965,
+        "text": "Ruushka ",
+        "start": 957,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1090,
+        "text": "Ruushka ",
+        "start": 1082,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1099,
+        "text": "Vladimir ",
+        "start": 1090,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1105,
+        "text": "Putin ",
+        "start": 1099,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1172,
+        "text": "Faransiiska ",
+        "start": 1160,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1181,
+        "text": "Emmanuel ",
+        "start": 1172,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1188,
+        "text": "Macron ",
+        "start": 1181,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1307,
+        "text": "Ruushka ",
+        "start": 1299,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1371,
+        "text": "Armenia",
+        "start": 1364,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1507,
+        "text": "Azerbaijan",
+        "start": 1497,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1517,
+        "text": "Armenia ",
+        "start": 1509,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1541,
+        "text": "Nagorno",
+        "start": 1534,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1550,
+        "text": "Karabakh",
+        "start": 1542,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 1704,
+        "text": "Azerbaijan ",
+        "start": 1693,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1710,
+        "text": "Ilham ",
+        "start": 1704,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1716,
+        "text": "Aliyey",
+        "start": 1710,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1797,
+        "text": "Armenia",
+        "start": 1790,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1925,
+        "text": "Nagorno",
+        "start": 1918,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1935,
+        "text": "Karabakh ",
+        "start": 1926,
+        "labels": [
+          "I-LOC"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:46:23.084732Z",
+    "updated_at": "2024-02-27T15:46:23.084740Z",
+    "lead_time": 396.929
+  },
+  {
+    "text": "Sida uu ku soo waramaya weriyaha BBC-da Cali Nuur Salaad qaban-qaabada mooshinkan ayaa xalay oo dhan waxa uu ka socday gudaha magaalada Muqdisho. Sida ku cad qoraalka mooshinka ay xildhibaanada u gudbiyeen guddoonka baarlamaanka, guddoomiye Jawaari ayay xildhibaanadani ku eedeeyeen arrimo ay ka mid yihiin in uu hareer maray dastuurka dalka, taa oo ay sheegeen in ay waxyeeli karta qarannimada Soomaaliya. Waxaa kale oo ay ku eedeeyeen xadgudub ka dhan ah xeer hoosaadka baarlamaanka iyo in uu ku fashilmay dhameystirka qaab dhismeedka guddiyada baarlamaanka, gaar ahaanna guddiga adeegga baarlamaanka. Guddoomiye Jawaari wali kama uusan hadlin eedeymaha uu xambaarsan yahay mooshinkan oo la sheegay in xildhibaanadu ay u gudbiyeen ku xigeenka koobaad ee guddoonka baarlamaanka. Kalfadhigii saddexaad ee baarlamaanka markii uu furmayay ayaa guddoomiye Jawaari waxa uu soo taxay hindise-sharciyeedyo badan oo ay ahayd in golaha fulinta uu u soo gudbiyo baarlamaanka, kuwaa oo uu sheegay in aanan wali la soo gudbin, waxa uuna ka codsaday golaha fulinta in arrintaasi ay soo dedejiyaan. Mooshinka ka dhanka ah guddoomiye Jawaari ayaa noqonaya kii ugu horreeyay oo ka dhan ah madaxda qaranka oo rasmiyan baarlamaanka la hor keena tan iyo markii la soo doortay baarlamaanka hadda jira muddo haatan laga joogo in kabadan hal sano.",
+    "label": [
+      {
+        "end": 39,
+        "text": "BBC-da",
+        "start": 33,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 45,
+        "text": "Cali ",
+        "start": 40,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 50,
+        "text": "Nuur ",
+        "start": 45,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 57,
+        "text": "Salaad ",
+        "start": 50,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 144,
+        "text": "Muqdisho",
+        "start": 136,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 216,
+        "text": "guddoonka ",
+        "start": 206,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 228,
+        "text": "baarlamaanka",
+        "start": 216,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 249,
+        "text": "Jawaari ",
+        "start": 241,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 405,
+        "text": "Soomaaliya",
+        "start": 395,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 766,
+        "text": "guddoonka ",
+        "start": 756,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 778,
+        "text": "baarlamaanka",
+        "start": 766,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 861,
+        "text": "Jawaari ",
+        "start": 853,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1128,
+        "text": "Jawaari ",
+        "start": 1120,
+        "labels": [
+          "PER"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:48:28.396238Z",
+    "updated_at": "2024-02-27T15:48:28.396244Z",
+    "lead_time": 121.893
+  },
+  {
+    "text": "\"Iyadoo aan la xallinin is afgaranwaaga muddada dheer soo taagnaa iyo arrinta siyaasiga ee dhextaalla Soomaalida Ogaadeenya ku nool iyo Itoobiya in hantidoodii loo gacan dhaafo oo lagu quudiyo dad kale oo Itoobiyaan ah waa gacan dhaaf waana diidannahay\" ayuu yiri Afhayeenka Jabhadda ONLF Caddaani Hiirmooge. Dawladda Itoobiya ayaa Markii u horraysay shidaal tijaabo ah ka soo saartay deegaanka Soomaalida Itoobiya. Ra'iisulwasaare Abiy Axmed oo arrintaas ka hadlayana wuxuu sheegay in maalinkaste la soo saari doono 450 foosto oo shidaal cayriin ah, sannadka u horreeyana la filayo in ay ka faa'iidaan hal bilyan oo doolar. \"Marka ay shaqadu dhamaato ee aan ka dhoofino dekedda Jabuuti waxaan qiyaasaynaa in aan sannadkii ka heli doono siddeed bilyan oo doolar\" ayuu yiri Abiy. Caddaani oo waraysi gaar ah siiyay BBC ayaa la waydiiyay: haddii gobolku uu ka mid yahay Itoobiya kharashka lagu soo saarayna ay bixisay oo shirkad qandaraas ku siisay hantida Itoobiyoo dhan baa leh, marka soo kama haboona in aad dadka u ogolaataan nolol iyo hormarkooda? \"Anagu Itoobi kama mid nihin, dhaqaalaheeda lama lihin, siyaasadda Itoobiya waxba kuma lihin, dad la haystaan nahay qoribaana lagu qabsaday walina waan diidanayn oo iska caabin baan wadnay waana sii wadi doonnaa, hantida shacbi Soomaaliyeed baa iska leh Itoobiyana ma laha\" ayuu yiri caddaani. Ra'iisulwasaaraha cusub ee Itoobiya ayaa labadii bilood ee uu xilka hayay sameeyay isbadallo waawayn isaga oo cafiyay maxaabiistii siyaasadda, jacayl iyo wada jirna ugu baaqay dadka Itoobiya. Wadamada dariska ah ayuu durba u safray oo heshiisyo la galay, wuxuuna si aan la filaynin gogol nabadeed ugu fidiyay Eritrea isaga oo ballanqaaday in uu ku wareejin doono dhulka ay ku muransan yihiin. Haddaba BBC-da ayaa caddaani waydiisay sida diidmada jabhadda iyo Isbadalladaas Itoobiya ay isu waafajin karaan. \"Dadaal nabadeed mab'da ayuu naga yahay waana soo dhawaynaynaa, arrinta Ogaadeenyana in si nabad ah lagu xalliyo barnaamij siyaasi ah bay naga tahay\" ayuu yiri caddaani. Waraysiga Caddaani hoos ka dhagayso.",
+    "label": [
+      {
+        "end": 113,
+        "text": "Soomaalida ",
+        "start": 102,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 145,
+        "text": "Itoobiya ",
+        "start": 136,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 216,
+        "text": "Itoobiyaan ",
+        "start": 205,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 284,
+        "text": "Jabhadda ",
+        "start": 275,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 289,
+        "text": "ONLF ",
+        "start": 284,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 298,
+        "text": "Caddaani ",
+        "start": 289,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 307,
+        "text": "Hiirmooge",
+        "start": 298,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 327,
+        "text": "Itoobiya ",
+        "start": 318,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 406,
+        "text": "Soomaalida ",
+        "start": 395,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 414,
+        "text": "Itoobiya",
+        "start": 406,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 437,
+        "text": "Abiy ",
+        "start": 432,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 443,
+        "text": "Axmed ",
+        "start": 437,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 687,
+        "text": "Jabuuti ",
+        "start": 679,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 777,
+        "text": "Abiy",
+        "start": 773,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 788,
+        "text": "Caddaani ",
+        "start": 779,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 818,
+        "text": "BBC ",
+        "start": 814,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 877,
+        "text": "Itoobiya ",
+        "start": 868,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 965,
+        "text": "Itoobiyoo ",
+        "start": 955,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1065,
+        "text": "Itoobi ",
+        "start": 1058,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1127,
+        "text": "Itoobiya ",
+        "start": 1118,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1535,
+        "text": "Itoobiya",
+        "start": 1527,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1662,
+        "text": "Eritrea ",
+        "start": 1654,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1752,
+        "text": "BBC-da",
+        "start": 1746,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1826,
+        "text": "Itoobiya",
+        "start": 1818,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 2040,
+        "text": "Caddaani ",
+        "start": 2031,
+        "labels": [
+          "PER"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:52:06.809989Z",
+    "updated_at": "2024-02-27T15:52:06.809993Z",
+    "lead_time": 215.951
+  },
+  {
+    "text": "Israa'iil oo heegan ka gashay buuraha Golan Ciidamada Isra'iil ayaa digniin ka bixiyey \"dhaqdhaqaaqa aan caadiga ahayn iney iiraan ka waddo Suuriya dadka ku nool deegaannada ku teedsan buuraha Golan Heights ay amar ku siiyeen iney diyaarsadaan hoyga bamka looga hortago. Ciidamadu waxay intaa ku dareen iney iisu diyaariyeen xaalad kasta oo halkaa ka timaaddo. Afhayeenka ciidanka Israa'iil Jonathan Conricus ayaa wuxuu sheegay \"weerar kasta oo uga yimaadda dhinaca Iiraan iney jawaabta ku habboon ay Isra'iil ka bixineyso.\" Digniinta Iiraan ayaa waxay ku soo beegmeysaa xilli uu madaxweyne Trump uu ku dhawaaqay inuu Mareykanka ka baxay heshiiska caalamiga ahaa ee ku saabsanaa arrimaha niyuukilarka Iiran. Ra'isal wasaare Benjamin Netanyahu ayaa wuxuu isna sheegay \"si buuxda iney u taageerayaan\" ka bixitaanka Trump ee heshiiska. Wuxuuna intaa ku daray \"heshiisku inuu Iiraan ka joojineyneyn iney bariga dhexe colaad ka abuurto, iyada oo weliba si lama filaan ah u si laba jibbaartay taasoon ka arkeyno bariga dhexe oo dhan. Ciidamada Israa'iil ayaa waxay ka digeen dhaqdhaqaaqyda aan caadiga ahayn ee ay suuriya ka waddo shacabka ku nool deegaanka buuraha Golan Heights ay isdiyaariyaan nidaamka ay isku difaaci lahaayeenna ay diyaarsadeen. Warbaahinta Israa'iil ayaa waxay sheegeen amarka ay ciidamada Israa'iil bixiyeen in la diyaarsado hoygi bamka laga geli lahaa inuu yahay kii ugu horreeyey oo Israa'iil ka soo baxa tani iyo inta uu billaawday dagaalka sokeeye ee Suuriya. Hase yeeshee Israa'iil ma sheegin iney dagaal qaadeyso iyo inkale, balse waxay sheegtay iney joojineyso waxa ay ku sheegtay \"isballaadhinta\" ay ciidamada iiraan ka wdaan Suuriya. Israa'iil ayaa waxay horay u sheegtay iney ururka Xisbullaah ee hubeysan ee ay Iiraan taageerto iney marar badan hub siisay tani iyo marki uu soo billaawday dagaalka suuriya. Iiraan ayaa waxay garab taagneyd Madaxweyne Asad dagaalka sokeeya ee ka socday suuriya, waxayna suuriya geeysay boqollaal la taliyeyaal ciidankeeda ka mid ah iyo kumannaan miliishiyaad ah oo ay soo tababartay. Israa'iil buuraha Golan Heights waxay Suuriya ka qabsatay dagaalki llixda maalmood oo dhacay 1967 ee dhexmaray Carabta iyo Israa'iil.",
+    "label": [
+      {
+        "end": 10,
+        "text": "Israa'iil ",
+        "start": 0,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 54,
+        "text": "Ciidamada ",
+        "start": 44,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 63,
+        "text": "Isra'iil ",
+        "start": 54,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 148,
+        "text": "Suuriya ",
+        "start": 140,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 199,
+        "text": "Golan ",
+        "start": 193,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 207,
+        "text": "Heights ",
+        "start": 199,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 400,
+        "text": "Jonathan ",
+        "start": 391,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 409,
+        "text": "Conricus ",
+        "start": 400,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 510,
+        "text": "Isra'iil ",
+        "start": 501,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 381,
+        "text": "ciidanka ",
+        "start": 372,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 391,
+        "text": "Israa'iil ",
+        "start": 381,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 597,
+        "text": "Trump ",
+        "start": 591,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 629,
+        "text": "Mareykanka ",
+        "start": 618,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 706,
+        "text": "Iiran",
+        "start": 701,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 733,
+        "text": "Benjamin ",
+        "start": 724,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 743,
+        "text": "Netanyahu ",
+        "start": 733,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 819,
+        "text": "Trump ",
+        "start": 813,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 879,
+        "text": "Iiraan ",
+        "start": 872,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 907,
+        "text": "bariga ",
+        "start": 900,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 913,
+        "text": "dhexe ",
+        "start": 907,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1013,
+        "text": "bariga ",
+        "start": 1006,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1019,
+        "text": "dhexe ",
+        "start": 1013,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1257,
+        "text": "Warbaahinta ",
+        "start": 1245,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1267,
+        "text": "Israa'iil ",
+        "start": 1257,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1038,
+        "text": "Ciidamada ",
+        "start": 1028,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1048,
+        "text": "Israa'iil ",
+        "start": 1038,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1307,
+        "text": "ciidamada ",
+        "start": 1297,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1317,
+        "text": "Israa'iil ",
+        "start": 1307,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1413,
+        "text": "Israa'iil ",
+        "start": 1403,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1480,
+        "text": "Suuriya",
+        "start": 1473,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1505,
+        "text": "Israa'iil ",
+        "start": 1495,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1636,
+        "text": "ciidamada ",
+        "start": 1626,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1643,
+        "text": "iiraan ",
+        "start": 1636,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1659,
+        "text": "Suuriya",
+        "start": 1652,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1671,
+        "text": "Israa'iil ",
+        "start": 1661,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1722,
+        "text": "Xisbullaah ",
+        "start": 1711,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1747,
+        "text": "Iiraan ",
+        "start": 1740,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1827,
+        "text": "dagaalka ",
+        "start": 1818,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1834,
+        "text": "suuriya",
+        "start": 1827,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 1843,
+        "text": "Iiraan ",
+        "start": 1836,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1885,
+        "text": "Asad ",
+        "start": 1880,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1922,
+        "text": "suuriya",
+        "start": 1915,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1940,
+        "text": "suuriya ",
+        "start": 1932,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 2056,
+        "text": "Israa'iil ",
+        "start": 2046,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 2021,
+        "text": "miliishiyaad ",
+        "start": 2008,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 2070,
+        "text": "Golan ",
+        "start": 2064,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 2078,
+        "text": "Heights ",
+        "start": 2070,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 2092,
+        "text": "Suuriya ",
+        "start": 2084,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 2178,
+        "text": "Israa'iil",
+        "start": 2169,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 2165,
+        "text": "Carabta ",
+        "start": 2157,
+        "labels": [
+          "B-ORG"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T14:59:40.521838Z",
+    "updated_at": "2024-02-27T14:59:40.521847Z",
+    "lead_time": 503.699
+  },
+  {
+    "text": "Daawo: Baaritaanka werarkii wiilka Soomaaliga ee Ohio Weerarkaasi oo Jimcihii dhacay ayaa waxaa geystay wiil Soomaali ah Cabdul Rasaq Cali Cartan oo jaamacadaasi wax ka baranayay. Kooxda la magac baxday Dowladda Islaamnka ayaa sheegatay inay ka dambeysay weerarkaasi oo 11 qof lagu dhaawacay. Bogga wakaaladda wararka ee xiriirika la leh kooxdaasi, Amaq ayaa sheegay in wiilkaasi 18 sano jirka ahaa ee bartay cilmiga ganacsiga uu ahaa \"Askeri\" iyaga ka tirsan. Baaritaan lagu hayo weerar wiil Soomaali uu ku qaaday Jaamacada Ohio Trump oo weeraray Soomaalida Minnesota Abdul Razak Cali Cartan ayaa sheegay August inuu ka cabsanayo inuu dadka ku dhex tukado \"Kooxda ISIS ayaa ku faaneyso tooriyayntii jamaacadda Ohio oo uu geystay qaxooti Soomaali ah oo markii horaba aan mudneyn inuu dalkeena joogo'', ayuu yiri, Donald Trump oo bartiisa Twitter-ka hadalkan ku qoray. Bilihii ugu danbeeyay, masuuliyiinta federaalka ayaa ka digay khatarta weerarada mintidiinta ay ku adeegsan karaan mindi iyo baabuur si ay dad u weeraraan Kooxda la magac baxday dowladda Islaamiga ee IS, ayaa ku guubaabisay dadka taageersan inay isticmaalaan wax walba oo ay weerar ku qaadi karaan. Waxay kaloo ugu baaqday in dadka ay isticmaalaan baabuur, si ay u weeraraan xuska maalinta Thanksgiving Day, ee la isugu soo baxay magaalada New York maalmihii la soo dhaafay. Daawo: Trump oo eedeeyay Soomaalida",
+    "label": [
+      {
+        "end": 54,
+        "text": "Ohio ",
+        "start": 49,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 118,
+        "text": "Soomaali ",
+        "start": 109,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 133,
+        "text": "Cabdul Rasaq",
+        "start": 121,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 139,
+        "text": "Cali ",
+        "start": 134,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 146,
+        "text": "Cartan ",
+        "start": 139,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 502,
+        "text": "Soomaali ",
+        "start": 493,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 536,
+        "text": "Trump ",
+        "start": 530,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 569,
+        "text": "Minnesota ",
+        "start": 559,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 559,
+        "text": "Soomaalida ",
+        "start": 548,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 580,
+        "text": "Abdul Razak",
+        "start": 569,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 586,
+        "text": "Cali ",
+        "start": 581,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 593,
+        "text": "Cartan ",
+        "start": 586,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 665,
+        "text": "Kooxda ",
+        "start": 658,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 670,
+        "text": "ISIS ",
+        "start": 665,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 716,
+        "text": "Ohio ",
+        "start": 711,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 530,
+        "text": "Ohio ",
+        "start": 525,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 747,
+        "text": "Soomaali ",
+        "start": 738,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 820,
+        "text": "Donald ",
+        "start": 813,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 826,
+        "text": "Trump ",
+        "start": 820,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1055,
+        "text": "dowladda ",
+        "start": 1046,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1065,
+        "text": "Islaamiga ",
+        "start": 1055,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1070,
+        "text": "IS",
+        "start": 1068,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1312,
+        "text": "New ",
+        "start": 1308,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1317,
+        "text": "York ",
+        "start": 1312,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 1356,
+        "text": "Trump ",
+        "start": 1350,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1378,
+        "text": "Soomaalida",
+        "start": 1368,
+        "labels": [
+          "PER"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:08:45.701488Z",
+    "updated_at": "2024-02-27T15:09:25.033881Z",
+    "lead_time": 2204.145
+  },
+  {
+    "text": "Carruurta ayaa inta badan wajahaysa gaajo ba'an. Hay'addan oo jeedinayay baaq deg deg ah ayaa waxa ay dalbanaysaa gargaar bani'aadanimo oo kabadan hal bilyan oo doolar si loogu gurmado dhulka ay dhibaatada ka soo gaartay weerarrada kooxda Booko Xaraam. Qaramada Midoobey ayaa xaaladda ka jirta woqooyiga Nigeria ku tilmaantay xasaaraddii ugu ba'nayd ee maanta soo wajahday qaaradda Afrika. Inkastoo milatariga dalka Nigeria uu hadda la wareegay dhul ballaaran oo ay horey u maamuli jirtay kooxdan Booko Xaraam, haddana dhibaatada kooxdan ayaa waxa ay wax soo saarkii beeraha iyo sidoo kale gargaarka bani'aadanimo oo aan gaari karin dhulka ay ka taliso. Cunno la'aan ba'an ayaa sababtay in dadku ay gaajo u dhintaan. Hay'adda dhakhaatiirta aan xudduudda lahayn ayaa bishii la soo dhaafay waxa ay qiyaastay in kummanaan carruur ah ay durbaba gaajo u dhinteen. Qaramada Midoobey waxa ay hadda sheegaysaa in ay u baahan tahay gargaar bani'aadanimo oo deg deg ah in ay gaarsiiso ku dhawaad toddobo milyan oo qof. Colaadda dalka Nigeria ayaa hadda waxa ay yeelanaysaa waji cusub kaddib sanaddo ay rabshado ka socdeen dalkaasi, waxaana hadda ay cabsidu tahay in gaajo ay layn karto dad ka badan kuwa kooxda Booko Xaraam ay laysay.",
+    "label": [
+      {
+        "end": 245,
+        "text": "Booko ",
+        "start": 239,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 251,
+        "text": "Xaraam",
+        "start": 245,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 262,
+        "text": "Qaramada ",
+        "start": 253,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 271,
+        "text": "Midoobey ",
+        "start": 262,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 312,
+        "text": "Nigeria ",
+        "start": 304,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 424,
+        "text": "Nigeria ",
+        "start": 416,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 503,
+        "text": "Booko ",
+        "start": 497,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 509,
+        "text": "Xaraam",
+        "start": 503,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 868,
+        "text": "Qaramada ",
+        "start": 859,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 877,
+        "text": "Midoobey ",
+        "start": 868,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1032,
+        "text": "Nigeria ",
+        "start": 1024,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1207,
+        "text": "Booko ",
+        "start": 1201,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1214,
+        "text": "Xaraam ",
+        "start": 1207,
+        "labels": [
+          "I-ORG"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:11:15.307861Z",
+    "updated_at": "2024-02-27T15:11:15.307869Z",
+    "lead_time": 107.662
+  },
+  {
+    "text": "Waraaqda waxaa ku qornaa \"Waxaan nahay labo gabdhood oo da'yar oo midi Yuhuud tahay midina Falastiiniyadâ€¦ arrintaas aad ayay noo taabanaysaa\". Waxay ku baaqeen in bandhig fanneedkaasi uu taageero u muujin doono haysashada Israa'iil ee dhulka Falastiiniyiinta. Lorde waxay sheegtay in ay la hadlayso dadyaw kala duwan si ay ugala tashato go'aankii ay arrintaas ka qaadan lahayd. Bandhig fanneedka Lorde ee Israa'iil waxaa su'aal galiyay labo ka mid ah taageerayaasheeda oo ka soo jeeda isla dalkeeda New Zealand. Justine Sachs oo Yuhuud ah iyo Nadiyaa Abu-Shanab oo Falastiiniyad ah ayaa qoray waraaq furan oo ay u direen fannaanada waxay ku sheegeen \"in haddii ay bandhig fanneed qabato ay taasi dirayso fariin khaldan. Ku ciyaaridda Tel Aviv-na loo arki doono taageero loo muujinayo siyaasadaha dawladda Israa'iil, xataa haddii aadan ka hadlin arrin siyaasadeed\". Warqaddan ayaa timid ka dib markii Donald Trump uu soo bandhigay go'aankiisii muranka badan dhaliyay ee uu Qudus ugu aqoonsaday caasimadda Israa'iil, arrintaas oo horseeday dibad baxyo ka dhacay Bariga Dhexe. Falastiiniyiinta iyo Israa'iil ayaa sannado badan isugu dhacsanaa cidda leh Qudus. Gollaha loo dhan yahay ee Qaramada Midoobayna wuxuu si aqlabiyad uga soo horjeedsaday go'aankii Trump. Ma aha markii koobaad oo bandhig faneed loo baajiyo xaalad Israa'iil ka taagan. Elvis Costello oo ah heesaa Britain u dhashay ayaa labo bandhig fanneed baajiyay sannadkii 2010kii isagoo ku sababeeyay sida loola dhaqmayo Falastiiniyiinta. Wakhtigaasna wuxuu yiri: \"Waxaa jira wakhtiyo in magacaaga uu ku jiro diiwaanka bandhig faneed loo tarjuman karo fal siyaasadeed oo ka saameyn badan heesaha halkaa laga qaadayo, waxaana dadka qaar ay u fahmi karaan in qofka aanu ka fekerayn dhibaatada haysata dadka aan waxba galabsan.\"",
+    "label": [
+      {
+        "end": 260,
+        "text": "Falastiiniyiinta",
+        "start": 244,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 268,
+        "text": "Lorde ",
+        "start": 262,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 404,
+        "text": "Lorde ",
+        "start": 398,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 417,
+        "text": "Israa'iil ",
+        "start": 407,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 505,
+        "text": "New ",
+        "start": 501,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 512,
+        "text": "Zealand",
+        "start": 505,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 522,
+        "text": "Justine ",
+        "start": 514,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 528,
+        "text": "Sachs ",
+        "start": 522,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 553,
+        "text": "Nadiyaa ",
+        "start": 545,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 564,
+        "text": "Abu-Shanab ",
+        "start": 553,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 744,
+        "text": "Tel Aviv",
+        "start": 736,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 816,
+        "text": "Israa'iil",
+        "start": 807,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 909,
+        "text": "Donald ",
+        "start": 902,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 915,
+        "text": "Trump ",
+        "start": 909,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 980,
+        "text": "Qudus ",
+        "start": 974,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1015,
+        "text": "Israa'iil",
+        "start": 1006,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1093,
+        "text": "Falastiiniyiinta ",
+        "start": 1076,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1107,
+        "text": "Israa'iil ",
+        "start": 1097,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1069,
+        "text": "Bariga ",
+        "start": 1062,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1074,
+        "text": "Dhexe",
+        "start": 1069,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1157,
+        "text": "Qudus",
+        "start": 1152,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1194,
+        "text": "Qaramada ",
+        "start": 1185,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1205,
+        "text": "Midoobayna ",
+        "start": 1194,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1260,
+        "text": "Trump",
+        "start": 1255,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1348,
+        "text": "Elvis ",
+        "start": 1342,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1357,
+        "text": "Costello ",
+        "start": 1348,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1378,
+        "text": "Britain ",
+        "start": 1370,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1498,
+        "text": "Falastiiniyiinta",
+        "start": 1482,
+        "labels": [
+          "B-ORG"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:16:18.304877Z",
+    "updated_at": "2024-02-27T15:16:18.304883Z",
+    "lead_time": 299.925
+  },
+  {
+    "text": "Ciidammo gawaari qafilan wata ayaa la arkay iyagoo ka boosqaadanaya duleedka magaalada Harare Talaadadii Madaxweynaha dalka Koonfur Afrika Jacob Zuma ayaa sheegay inuu la hadlay Mugabe oo u sheegy in laga dhigay xabsi guri balse uu aad u fiican u yahay. Ciidammo ayaa lagu soo warramayaa in ay la wareegeen xarunta guud ee telefishinka qaranka ee Zimbabwe ee magaciisa loo soo gaabiyo ZBC, iyadoo badhtanka lagaga jiro xiisadda sii koraysa ee dalkaasi ka jirta. Israsaasayn culus iyo dhawaqa gantaallo ayaa laga maqlay dhanka waqooyi, inkastoo aysan caddayn waxa ay xaaladdu ku sugan tahay. Ilaa iyo hadda ma jiro wax hadal hadal ah oo ka soo yeeray madaxweyne Robert Mugabe 93 jir ah. Safiirka Zimbabwe ee Koonfur Afrika Isaac Moyo wuxuu meesha ka saaray wax afgambi ah, wuxuuna sheegay in ay dawladdu wali shaqaynayso. Xaaladdan ka sii daraysa ayaa timid ka dib markii xisbiga talada haya ee Zimbabwe uu taliyaha ciidammada ku eedeeyay \"khiyaano qaran\" ka dib markii uu ka digay in ay macquul tahay in milatarigu uu xaaladda soo farogaliyo. Generaal Constantino Chiwenga ayaa khilaafay madaxweyne Mugabe ka dib markii uu xilka ka qaaday madaxweyne ku xigeenkii. Chiwenga ayaana sheegay in milatarigu uu u diyaarsan yahay in uu soo afjaro khilaafka xisbiga Zanu-PF Xiisadduna waxay cirka isku sii shareertay Talaadadii markii gawaari qafilan lagu arkay iyaga oo ka boos qaadanaya duleedka wadooyinka magaalada caasimadda ah ee Harare, inkastoo uusan caddayn ujeedadoodu.Milatari la wareegay telefishinka qaranka Zimbabwe. Taliyaha ciidammada Zimbabwe Constantino Chiwenga ayaa ka digay in milatarigu uu talada la wareegi doono Xaaladdan ka sii daraysa ayaa timid ka dib markii xisbiga talada haya ee Zimbabwe uu taliyaha ciidammada ku eedeeyay \"khiyaano qaran\" ka dib markii uu ka digay in ay macquul tahay in milatarigu uu xaaladda soo farogaliyo. Generaal Constantino Chiwenga ayaa khilaafay madaxweyne Mugabe ka dib markii uu xilka ka qaaday madaxweyne ku xigeenkii. Grace Mugabe oo ah xaaska madaxweynaha ayaa loo arkayay in ay xilka la wareegi doonto",
+    "label": [
+      {
+        "end": 94,
+        "text": "Harare ",
+        "start": 87,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 132,
+        "text": "Koonfur ",
+        "start": 124,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 139,
+        "text": "Afrika ",
+        "start": 132,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 145,
+        "text": "Jacob ",
+        "start": 139,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 150,
+        "text": "Zuma ",
+        "start": 145,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 388,
+        "text": "ZBC",
+        "start": 385,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 336,
+        "text": "telefishinka ",
+        "start": 323,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 344,
+        "text": "qaranka ",
+        "start": 336,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 346,
+        "text": "ee",
+        "start": 344,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 356,
+        "text": "Zimbabwe ",
+        "start": 347,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 668,
+        "text": "Robert ",
+        "start": 661,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 675,
+        "text": "Mugabe ",
+        "start": 668,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 185,
+        "text": "Mugabe ",
+        "start": 178,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 704,
+        "text": "Zimbabwe ",
+        "start": 695,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 715,
+        "text": "Koonfur ",
+        "start": 707,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 722,
+        "text": "Afrika ",
+        "start": 715,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 728,
+        "text": "Isaac ",
+        "start": 722,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 733,
+        "text": "Moyo ",
+        "start": 728,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 903,
+        "text": "Zimbabwe ",
+        "start": 894,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1064,
+        "text": "Constantino ",
+        "start": 1052,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1073,
+        "text": "Chiwenga ",
+        "start": 1064,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1173,
+        "text": "Chiwenga ",
+        "start": 1164,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1258,
+        "text": "xisbiga ",
+        "start": 1250,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 1265,
+        "text": "Zanu-PF",
+        "start": 1258,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1434,
+        "text": "Harare",
+        "start": 1428,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1521,
+        "text": "Zimbabwe",
+        "start": 1513,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1552,
+        "text": "Zimbabwe ",
+        "start": 1543,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1564,
+        "text": "Constantino ",
+        "start": 1552,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1573,
+        "text": "Chiwenga ",
+        "start": 1564,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1710,
+        "text": "Zimbabwe ",
+        "start": 1701,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 1871,
+        "text": "Constantino ",
+        "start": 1859,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1880,
+        "text": "Chiwenga ",
+        "start": 1871,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1913,
+        "text": "Mugabe ",
+        "start": 1906,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1977,
+        "text": "Grace ",
+        "start": 1971,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1984,
+        "text": "Mugabe ",
+        "start": 1977,
+        "labels": [
+          "PER"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:26:06.326176Z",
+    "updated_at": "2024-02-27T15:26:06.326184Z",
+    "lead_time": 257.782
+  },
+  {
+    "text": "Naciima Axmed Ibraahim, oo maanta lagu xukumay saddex sano oo xarig ah Maxkamadda ayaa ku dhawaaqday in lagu helay Naciima denbi lagu tilmaamay inay hadallo cay, iyo cambaareyn oo waxyeello ku ah Jamhuuriyadda iskeed ugu dhawaaqday madax bannaanida ee Somaliland jeedisay iyadoo markaa ku sugneyd muqdisho. Gudoomiyaha xarunta xuquuqal insaanka ee Hargeysa Guuleed Dalfac oo la hadlay weriyaha BBC-da ee Hargeysa Axmed Saciid Cige ayaa waxa uu sheegay in qareennada difaacayay Abwaanad Naciima Axmed Ibraahim ay rafcaan ka qaateen xukunkan. Gudoomiye Guuleed waxa uu kaloo sheegay in xarunta xuquuqal insaanka ee Hargeysa ay cambaareyneyso xukunkan oo ah mid ka hor imanaya xorriyada qofka ee hadalka. Maxay tahay waxa Somalilan au u haysata Naciima Qorane? Bilowgii bishii hore ayey aheyd markii mas'uuliyiinta Somaliland, ay dacwad rasmi ah ku soo oogeen Naciima Axmed Ibraahim, taas oo ay ku eedeeyeen inay faafisay hadallo ay kaga been sheegayso jiritaanka Somaliland. Xarigga Naciima ee dabayaaqadii bishii Janaayo ayaa yimid kaddib markii ay ka soo noqotey safar ay ku tagtay magaalada Muqdisho, oo ay kaga qeyb gashey barnaamij ay qabaneysay warbaahinta TEDx. Gabyaaga ayaa aheyd qof aan ka gaban doonitaankeeda midnimada Soomaaliya, taasoo ay ku muujisay qoraalo ay galisay baraha bulshada kuwada xiriirto ee Facebook-ga, iyo xafladaha la isugu yimaado.",
+    "label": [
+      {
+        "end": 8,
+        "text": "Naciima ",
+        "start": 0,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 14,
+        "text": "Axmed ",
+        "start": 8,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 22,
+        "text": "Ibraahim",
+        "start": 14,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 123,
+        "text": "Naciima ",
+        "start": 115,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 263,
+        "text": "Somaliland ",
+        "start": 252,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 305,
+        "text": "muqdisho",
+        "start": 297,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 327,
+        "text": "xarunta ",
+        "start": 319,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 336,
+        "text": "xuquuqal ",
+        "start": 327,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 345,
+        "text": "insaanka ",
+        "start": 336,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 347,
+        "text": "ee",
+        "start": 345,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 357,
+        "text": "Hargeysa ",
+        "start": 348,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 365,
+        "text": "Guuleed ",
+        "start": 357,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 372,
+        "text": "Dalfac ",
+        "start": 365,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 397,
+        "text": "BBC",
+        "start": 394,
+        "labels": [
+          "B-ORG"
+        ]
+      },
+      {
+        "end": 413,
+        "text": "Hargeysa ",
+        "start": 404,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 419,
+        "text": "Axmed ",
+        "start": 413,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 426,
+        "text": "Saciid ",
+        "start": 419,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 431,
+        "text": "Cige ",
+        "start": 426,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 494,
+        "text": "Naciima ",
+        "start": 486,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 500,
+        "text": "Axmed ",
+        "start": 494,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 509,
+        "text": "Ibraahim ",
+        "start": 500,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 559,
+        "text": "Guuleed ",
+        "start": 551,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 622,
+        "text": "Hargeysa ",
+        "start": 613,
+        "labels": [
+          "I-ORG"
+        ]
+      },
+      {
+        "end": 750,
+        "text": "Naciima ",
+        "start": 742,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 756,
+        "text": "Qorane",
+        "start": 750,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 822,
+        "text": "Somaliland",
+        "start": 812,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 865,
+        "text": "Naciima ",
+        "start": 857,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 871,
+        "text": "Axmed ",
+        "start": 865,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 879,
+        "text": "Ibraahim",
+        "start": 871,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 971,
+        "text": "Somaliland",
+        "start": 961,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 989,
+        "text": "Naciima ",
+        "start": 981,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 1100,
+        "text": "Muqdisho",
+        "start": 1092,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1165,
+        "text": "TEDx",
+        "start": 1161,
+        "labels": [
+          "B-ORG"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:33:14.425354Z",
+    "updated_at": "2024-02-27T15:33:14.425364Z",
+    "lead_time": 171.696
+  },
+  {
+    "text": "Khariirad Wakaaladda ayaa soo xiganaysa wasiirka arrimaha dibadda ee Sudan Ibrahim Ghandour. Wadahadaladani oo ay lahaayeen wasiirada arrimaha dibadda iyo saraakiisha sirdoonka islamarkana socday 17 saacadood ayaa lagu guuldaraystay in la xaliyo khilaafkii u dhaxeeya dalalka ee wabiga Nile. Masuliyiinta ayaa gaar ahaan ku guuldaraystay in ay xaliyaan arrinta ku saabsan biyo xireen ay ku baxayso 4 bilyan oo doolar kaasi oo ay dhisayso dowladda Itoobiya. \"Waxa aan maalin dhan ku jirnay wadahadal sida ay amreen hogaamiyayaasha saddexda dal , balse ma gaarin wax heshii ah, ma sii qeexi karo waxa ay yihiin waxyaaabaha la isku maandhaafay , balse waxaa jiray arrimo farsamo,\" ayuu Mr Ghandour u sheegay wariyayaasha. Dowladda Masar ayaa ka soo horjeedsatay mashruuca ay Itoobiya wabiga Nile uga dhisayso Biyo xireen ay doonayso in ay ka dhaliso koranto ay quwadeeda dhan tahay6,000. Masar ayaa sheegtay in biyo xireenkan uu saamaynayo helida biyaha Masar iyo Beeraleyda dalkaasi. Waxa ay Masar sidoo kale ku adkaysanaysaa in ay xaq taariikhi ah u leedahay taasi oo uu u damaanad qaaday heshiiskii la saxiixay 1929 iyo 1959, oo xaq u siinaya Masar 87% biyaha wabiga. Sudan ayaa dhanka kale aan ku faraxsanayn mashruuca Itoobiya. Laba qaybood ee wabiga Nile ee ka la ah Blue iyo White Nile ayaa waxa ay maraan caasimadda Sudan Khartoum.",
+    "label": [
+      {
+        "end": 75,
+        "text": "Sudan ",
+        "start": 69,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 83,
+        "text": "Ibrahim ",
+        "start": 75,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 91,
+        "text": "Ghandour",
+        "start": 83,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 455,
+        "text": "Itoobiya",
+        "start": 447,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 695,
+        "text": "Ghandour ",
+        "start": 686,
+        "labels": [
+          "PER"
+        ]
+      },
+      {
+        "end": 734,
+        "text": "Masar ",
+        "start": 728,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 781,
+        "text": "Itoobiya ",
+        "start": 772,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 286,
+        "text": "wabiga ",
+        "start": 279,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 290,
+        "text": "Nile",
+        "start": 286,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 788,
+        "text": "wabiga ",
+        "start": 781,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 793,
+        "text": "Nile ",
+        "start": 788,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 891,
+        "text": "Masar ",
+        "start": 885,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 957,
+        "text": "Masar ",
+        "start": 951,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1149,
+        "text": "Masar ",
+        "start": 1143,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1174,
+        "text": "Sudan ",
+        "start": 1168,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1228,
+        "text": "Itoobiya",
+        "start": 1220,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1253,
+        "text": "wabiga ",
+        "start": 1246,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1258,
+        "text": "Nile ",
+        "start": 1253,
+        "labels": [
+          "I-LOC"
+        ]
+      },
+      {
+        "end": 1327,
+        "text": "Sudan ",
+        "start": 1321,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1335,
+        "text": "Khartoum",
+        "start": 1327,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1275,
+        "text": "Blue ",
+        "start": 1270,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1285,
+        "text": "White ",
+        "start": 1279,
+        "labels": [
+          "B-LOC"
+        ]
+      },
+      {
+        "end": 1289,
+        "text": "Nile",
+        "start": 1285,
+        "labels": [
+          "I-LOC"
+        ]
+      }
+    ],
+    "annotator": null,
+    "annotation_id": null,
+    "created_at": "2024-02-27T15:37:07.689425Z",
+    "updated_at": "2024-02-27T15:37:07.689435Z",
+    "lead_time": 172.653
+  }
+]
